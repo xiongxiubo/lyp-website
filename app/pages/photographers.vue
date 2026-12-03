@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { site } from "~/data/site";
+import { photographerPrivacy, site } from "~/data/site";
 usePageMeta(
   "摄影师入驻",
   "了解旅艺拍摄影师服务与摄影师端，让摄影师在旅行现场发现故事，连接拍摄订单，完成作品交付。",
@@ -109,7 +109,24 @@ const platforms = [
             </b>
           </component>
         </div>
+        <p class="photographer-privacy-entry">
+          <NuxtLink :to="photographerPrivacy.to" no-prefetch>
+            {{ photographerPrivacy.label }}
+          </NuxtLink>
+        </p>
       </div>
     </section>
   </div>
 </template>
+
+<style scoped>
+.photographer-privacy-entry {
+  margin-top: 1.5rem;
+  color: var(--el-color-primary-dark-2);
+}
+
+.photographer-privacy-entry a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+</style>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { navigation, site } from "~/data/site";
+import { navigation, photographerPrivacy, site } from "~/data/site";
 </script>
 
 <template>
@@ -25,6 +25,9 @@ import { navigation, site } from "~/data/site";
             :to="item.to"
             >{{ item.label }}</NuxtLink
           >
+          <NuxtLink :to="photographerPrivacy.to" no-prefetch>
+            {{ photographerPrivacy.label }}
+          </NuxtLink>
         </nav>
       </div>
       <div>

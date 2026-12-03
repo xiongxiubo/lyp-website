@@ -21,6 +21,11 @@ export const site: SiteConfig = {
   icpNumber: "豫ICP备2026034896号",
 };
 
+export const photographerPrivacy = {
+  label: "摄影师隐私政策",
+  to: "/photographer-privacy",
+};
+
 export const navigation = [
   { label: "首页", to: "/" },
   { label: "产品与服务", to: "/#product-services" },

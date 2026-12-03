@@ -5,6 +5,11 @@ export default defineNuxtConfig({
   modules: ["@element-plus/nuxt"],
   runtimeConfig: {
     cooperationApiBaseUrl: "",
+    agreementApiBaseUrl: "",
+  },
+  routeRules: {
+    "/photographer-privacy": { headers: { "cache-control": "no-store" } },
+    "/api/agreements/photographer-privacy": { headers: { "cache-control": "no-store" } },
   },
   css: ["~/assets/css/main.css", "~/assets/css/responsive.css"],
   app: {

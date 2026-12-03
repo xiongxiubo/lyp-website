@@ -73,7 +73,7 @@ docker compose down
 
 不要在日常停止时添加 `down -v`，它会删除证书与配置卷。修改 `.env` 后使用 `up -d` 重建环境变量有变化的容器，仅执行 `restart` 或 Caddy reload 不会更新容器环境变量。
 
-部署后直接访问并刷新 `/`、`/photographers`、`/about`，确认页面、图片和样式正常，查看页面源代码确认包含 SSR 正文。正式域名启用后，检查 HTTPS 证书和 HTTP 自动跳转。
+部署后直接访问并刷新 `/`、`/photographers`、`/about`、`/photographer-privacy`，确认页面、图片和样式正常，查看页面源代码确认包含 SSR 正文。正式域名启用后，检查 HTTPS 证书和 HTTP 自动跳转。
 
 ## 页面
 
@@ -82,6 +82,7 @@ docker compose down
 | `/`              | 品牌首页，包含产品与城市/景区合作内容       |
 | `/photographers` | 摄影师服务及摄影师端介绍                  |
 | `/about`         | 品牌介绍；`#contact` 为联系与合作方向区域 |
+| `/photographer-privacy` | 后台当前发布的摄影师隐私政策 |
 
 导航、服务内容及站点信息统一维护于 `app/data/site.ts`。共享布局位于 `app/layouts`，展示组件位于 `app/components`。品牌基础样式与响应式样式分别位于 `app/assets/css/main.css` 和 `responsive.css`。
 
